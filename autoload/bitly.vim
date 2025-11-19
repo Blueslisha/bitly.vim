@@ -5,13 +5,13 @@
 let s:login  = 'bitlyvim'
 let s:apiKey = 'R_6f34b5ca68aed589e0368d6707f86353'
 
-let s:api_shorten          = 'http://api.bitly.com/v3/shorten'
-let s:api_expand           = 'http://api.bitly.com/v3/expand'
-let s:api_validate         = 'http://api.bitly.com/v3/validate'
-let s:api_clicks           = 'http://api.bitly.com/v3/clicks'
-let s:api_referrers        = 'http://api.bitly.com/v3/referrers'
-let s:api_countries        = 'http://api.bitly.com/v3/countries'
-let s:api_clicks_by_minute = 'http://api.bitly.com/v3/clicks_by_minute'
+let s:api_shorten          = 'https://api.bitly.com/v3/shorten'
+let s:api_expand           = 'https://api.bitly.com/v3/expand'
+let s:api_validate         = 'https://api.bitly.com/v3/validate'
+let s:api_clicks           = 'https://api.bitly.com/v3/clicks'
+let s:api_referrers        = 'https://api.bitly.com/v3/referrers'
+let s:api_countries        = 'https://api.bitly.com/v3/countries'
+let s:api_clicks_by_minute = 'https://api.bitly.com/v3/clicks_by_minute'
 "
 " get shortened url
 "   a:lngUrl string
